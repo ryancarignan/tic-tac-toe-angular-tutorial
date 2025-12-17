@@ -1,12 +1,14 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
 import { Square } from "./square/square";
+import { Board } from './board/board';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Square],
+  standalone: true,
+  imports: [RouterOutlet, Square, Board],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrls: ['./app.scss']
 })
 export class App {
   protected readonly title = signal('tic-tac-toe');

@@ -1,14 +1,16 @@
-import { Component } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
+import { CommonModule } from '@angular/common';
 import { Square } from '../square/square';
 
 @Component({
   selector: 'app-board',
-  imports: [],
+  standalone: true,
+  imports: [CommonModule, Square],
   templateUrl: './board.html',
-  styleUrl: './board.scss',
+  styleUrls: ['./board.scss'],
 })
-export class Board {
-  squares!: string[]; // all squares on the baord (as 'X', 'O', or null)
+export class Board implements OnInit {
+  squares!: Array<'X' | 'O' | null>; // all squares on the board (as 'X', 'O', or null)
   xIsNext!: boolean; // if the player 'X' is going next
   winner!: string; // the winner of the game
 
@@ -34,7 +36,7 @@ export class Board {
   // event handler for clicking a square
   makeMove(i: number) {
     if (!this.squares[i]) { // check square not already filled
-      this.squares.splice(i, 1, this.player); // fill square with current player's symbol
+      this.squares[i] = this.player; // fill square with current player's symbol
       this.winner = this.calculateWinner(); // check if game won
       this.xIsNext = !this.xIsNext; // next player's turn
     }
