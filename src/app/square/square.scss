@@ -1,0 +1,18 @@
+:host {
+  display: flex;
+
+  border: 1px solid var(--primary-color);
+  color: var(--primary-color);
+  button {
+    font-size: 7rem;
+    font-family: var(--font-family);
+    font-weight: 100;
+  }
+}
+
+button {
+  flex: 1;
+
+  background-color: var(--background-color);
+  border: none;
+}

@@ -1,1 +1,11 @@
 /* You can add global styles to this file, and also import other style files */
+:root {
+  --background-color: white;
+  --primary-color: black;
+  --secondary-color: grey;
+  --font-family: 'Courrier New', Courier, monospace;
+
+  font-family: var(--font-family);
+  color: var(--primary-color);
+  background-color: var(--background-color);
+}

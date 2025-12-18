@@ -6,8 +6,8 @@ import { Component, Input } from '@angular/core';
   template: `
     <button>{{value}}</button>
   `,
-  styles: [``],
+  styleUrls: ['./square.scss']
 })
 export class Square {
-  @Input() value?: 'X' | 'O' | null;
+  @Input() value?: 'x' | 'o' | null;
 }

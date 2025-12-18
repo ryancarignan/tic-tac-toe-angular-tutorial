@@ -1,12 +1,15 @@
-<h3>Current player: {{player}}</h3>
+<h3>Current Player: {{player}}</h3>
 
 <button type="button" (click)="newGame()">Start New Game</button>
-@if (winner && winner.length > 0) {
-  <h3>Player {{winner}} has won the game!</h3>
-}
 
 <main>
   @for (val of squares; track $index) {
     <app-square [value]="val" (click)="makeMove($index)"></app-square>
   }
 </main>
+
+@if (winner && winner.length > 0) {
+  <h3>Player {{winner}} has won the game!</h3>
+} @else {
+  <h3> </h3>
+}

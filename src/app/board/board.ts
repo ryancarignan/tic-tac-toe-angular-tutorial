@@ -10,7 +10,7 @@ import { Square } from '../square/square';
   styleUrls: ['./board.scss'],
 })
 export class Board implements OnInit {
-  squares!: Array<'X' | 'O' | null>; // all squares on the board (as 'X', 'O', or null)
+  squares!: Array<'x' | 'o' | null>; // all squares on the board (as 'X', 'O', or null)
   xIsNext!: boolean; // if the player 'X' is going next
   winner!: string; // the winner of the game
 
@@ -30,7 +30,7 @@ export class Board implements OnInit {
 
   // returns the player who's turn it is as a string
   get player() {
-    return this.xIsNext ? 'X' : 'O';
+    return this.xIsNext ? 'x' : 'o';
   }
 
   // event handler for clicking a square

@@ -1,10 +1,35 @@
-main {
-    display: grid;
-    grid-template-columns: 2rem 2rem 2rem;
-    grid-template-rows: 2rem 2rem 2rem;
-    grid-gap: 1px;
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  height: 100vh;
 }
 
-app-square {
-    border: 1px solid black;
+h3 {
+  color: var(--primary-color);
+  font-size: 1.5rem;
+}
+
+button {
+  color: var(--primary-color);
+  background-color: var(--background-color);
+  border: 1px solid black;
+  border-radius: 0px;
+  font-size: 1.5rem;
+  font-family: var(--font-family);
+  height: 5rem;
+  width: calc(30rem + 2px);
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-gap: 1px;
+
+  height: 80vw;
+  max-height: 30em;
+  width: 80vw;
+  max-width: 30rem;
 }
